@@ -270,6 +270,8 @@ This skill is small on purpose. Compose with:
 5. **IRON RULE — Pin CVEs and exploit commits.** `CVE-YYYY-NNNNN` and 40-char SHA, not paraphrases.
 6. **IRON RULE — Anonymity at submission.** Self-citations in third person; affiliations stripped; acknowledgements removed.
 7. **IRON RULE — Ethics before publication.** If the work touches humans, vulnerabilities, or sensitive data, the Ethics / Responsible-Disclosure section is mandatory and is drafted before the camera-ready, not after.
+8. **IRON RULE — Passive preprint only under review.** A preprint may be posted passively (IACR ePrint / arXiv, no promotion). Never *publicize* a paper that is under blind review — no social posts, no repository announcements, and never name the submission venue in any public field. Active publicizing can be a policy violation, not just a bias risk. See [references/lessons-from-practice.md](references/lessons-from-practice.md) §6.
+9. **IRON RULE — Every numeral traces to the fact pack.** No figure, rate, or formula enters the manuscript unless it traces to the single source-of-truth fact pack; unknowns are visible placeholders (`[TBD]` / `% TODO`), never invented numbers. See [references/lessons-from-practice.md](references/lessons-from-practice.md) §2.
 
 ---
 
@@ -283,6 +285,7 @@ This skill is small on purpose. Compose with:
 | [references/privacy-conventions.md](references/privacy-conventions.md) | DP variants, composition, anonymization vs DP, ML privacy attacks |
 | [references/ethics-disclosure.md](references/ethics-disclosure.md) | IRB language, 90-day disclosure, CVE process, artifact-eval expectations |
 | [references/anti-patterns.md](references/anti-patterns.md) | Bad → rewritten examples for every anti-pattern in the table above |
+| [references/lessons-from-practice.md](references/lessons-from-practice.md) | Process & workflow lessons: framing, fact-pack discipline, reviewer loop, figures, preprint/double-blind handling, evaluation rigor, repo & commit hygiene |
 
 LaTeX templates live in `templates/` — one per venue family with double-blind preamble, theorem environments, and a sample threat-model + security-claim block.
 
